@@ -39,6 +39,10 @@ const details = {
     // tags: [" Alice wawukali", " malawi wathu ", " malwi is onme"]
     
 }
+const additem =new details.items={productID: "P-003",
+        name:"console", quantuty:3, price:100000}
+details.payment.transactionid="TXN-12344u49"
+details.orderTotal=7894004
 
 //class object and constructor
 class Details {
@@ -57,3 +61,11 @@ class Details {
 
     }
 }
+
+//demonstration of JSON
+let json = JSON.stringify(details);
+console.log(json);
+
+let json2 = JSON.parse(json)
+console.log(json2);
+  
