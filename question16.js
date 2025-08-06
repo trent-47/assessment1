@@ -104,13 +104,8 @@ const products = [
 
 products.forEach(function(products) {
           
-            const h1 = document.createElement('h1');
-            
-       
-            
-          
+            const div = document.createElement('div');
+            const h1 = document.createElement('div');
             //h1.textContent = products.description;
-            
-            
             document.getElementById('output').appendChild(h1);
         });
