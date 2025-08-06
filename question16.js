@@ -106,6 +106,6 @@ products.forEach(function(products) {
           
             const div = document.createElement('div');
             const h1 = document.createElement('div');
-            //h1.textContent = products.description;
+            h1.textContent = "title";
             document.getElementById('output').appendChild(h1);
         });
